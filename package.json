@@ -1,0 +1,11 @@
+{
+  "name": "hacktrack-lite",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "python3 -m http.server 5173 -d dist",
+    "preview": "python3 -m http.server 4173 -d dist"
+  }
+}
