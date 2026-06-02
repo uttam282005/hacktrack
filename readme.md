@@ -5,6 +5,7 @@ A lightweight, frontend-only personal hackathon tracker that runs entirely in th
 ## Run
 
 ```bash
+npm install
 npm run build
 npm run dev
 ```
